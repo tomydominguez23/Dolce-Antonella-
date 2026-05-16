@@ -1,12 +1,12 @@
 [
   {"name":"theme_info","theme_name":"Dolce Antonella","theme_version":"1.0.0","theme_author":"Dolce Antonella","theme_documentation_url":"https://github.com","theme_support_url":"https://github.com"},
   {"name":"Colores","settings":[
-    {"type":"color","id":"color_background","label":"Fondo","default":"#FBF7F2"},
-    {"type":"color","id":"color_foreground","label":"Texto principal","default":"#2C2418"},
-    {"type":"color","id":"color_primary","label":"Color primario","default":"#8B4A3A"},
-    {"type":"color","id":"color_accent","label":"Acento","default":"#C9A227"},
-    {"type":"color","id":"color_muted","label":"Texto secundario","default":"#6B5E52"},
-    {"type":"color","id":"color_border","label":"Bordes","default":"#E8DDD0"}
+    {"type":"color","id":"color_background","label":"Fondo","default":"#FAF8F6"},
+    {"type":"color","id":"color_foreground","label":"Texto principal","default":"#2D3142"},
+    {"type":"color","id":"color_primary","label":"Color primario","default":"#7B8FA3"},
+    {"type":"color","id":"color_accent","label":"Acento","default":"#D4A5A5"},
+    {"type":"color","id":"color_muted","label":"Texto secundario","default":"#5C6370"},
+    {"type":"color","id":"color_border","label":"Bordes","default":"#E8E4E0"}
   ]},
   {"name":"Tipografia","settings":[
     {"type":"font_picker","id":"type_header_font","label":"Fuente titulos","default":"playfair_display_n4"},

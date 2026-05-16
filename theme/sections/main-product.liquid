@@ -30,6 +30,13 @@
         <div class="main-product__description rte">{{ product.description }}</div>
       {%- endif -%}
 
+      {%- if section.settings.size_guide != blank -%}
+        <div class="main-product__size-guide rte">
+          <h3 class="main-product__size-guide-title">{{ section.settings.size_guide_heading }}</h3>
+          {{ section.settings.size_guide }}
+        </div>
+      {%- endif -%}
+
       {%- assign product_form_id = 'product-form-' | append: section.id -%}
       {%- form 'product', product, id: product_form_id, class: 'main-product__form js-product-form' -%}
         <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" data-variant-id-input>
@@ -93,6 +100,8 @@
   "name": "Producto principal",
   "tag": "section",
   "settings": [
+    {"type":"text","id":"size_guide_heading","label":"Titulo guia de tallas","default":"Guia de tallas"},
+    {"type":"richtext","id":"size_guide","label":"Guia de tallas (opcional)","info":"Tabla o consejos RN a 8 anos"},
     {
       "type": "checkbox",
       "id": "show_vendor",

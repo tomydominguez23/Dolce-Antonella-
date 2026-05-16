@@ -20,6 +20,12 @@
       {%- endunless -%}
     </div>
     <h3 class="product-card__title">{{ product.title }}</h3>
+    {%- for option in product.options_with_values -%}
+      {%- assign on = option.name | downcase -%}
+      {%- if on == 'talla' or on == 'size' or on == 'tamaño' or on == 'tamano' -%}
+        <p class="product-card__sizes">{{ option.values | join: ', ' }}</p>
+      {%- endif -%}
+    {%- endfor -%}
     {% render 'price', product: product %}
   </a>
 </article>

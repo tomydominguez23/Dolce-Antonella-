@@ -1,4 +1,4 @@
-/* Dolce Antonella — base styles (uses CSS variables from layout/theme.liquid) */
+/* Dolce Antonella — moda infantil RN a 8 años (uses CSS variables from layout/theme.liquid) */
 
 *,
 *::before,
@@ -1067,4 +1067,99 @@ body.cart-drawer-open {
 
 .rte :last-child {
   margin-bottom: 0;
+}
+
+/* Comprar por edad */
+.section-header--center {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.age-categories__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 750px) {
+  .age-categories__grid--3 { grid-template-columns: repeat(3, 1fr); }
+  .age-categories__grid--4 { grid-template-columns: repeat(4, 1fr); }
+  .age-categories__grid--5 { grid-template-columns: repeat(5, 1fr); }
+}
+
+.age-categories__card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.age-categories__card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(45, 49, 66, 0.08);
+  color: inherit;
+}
+
+.age-categories__media {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.age-categories__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.age-categories__placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+}
+
+.age-categories__content {
+  padding: 0.85rem 1rem 1rem;
+  text-align: center;
+}
+
+.age-categories__title {
+  font-size: 1rem;
+  margin: 0 0 0.2rem;
+}
+
+.age-categories__subtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.main-product__size-guide {
+  margin-top: 1.25rem;
+  padding: 1rem 1.15rem;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.main-product__size-guide-title {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.product-card__sizes {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.hero__placeholder {
+  background: linear-gradient(135deg, #e8eef3 0%, #f5e6e8 50%, #faf8f6 100%);
 }

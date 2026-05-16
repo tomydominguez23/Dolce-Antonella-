@@ -1,4 +1,7 @@
-# Dolce Antonella — Tema Shopify
+# Dolce Antonella — Tema Shopify (moda infantil)
+
+Tienda de **ropa y accesorios para bebés y niños de recién nacido (RN) a 8 años**.
+
 
 Tema Online Store 2.0 para tienda de dulces artesanales. Todo el código está en la carpeta `theme/`.
 
@@ -45,3 +48,15 @@ shopify theme push --store TU-TIENDA.myshopify.com
 ## Personalización de colores
 
 En **Personalizar tema → Configuración del tema** puedes cambiar fondo, primario (#8B4A3A), acento dorado y tipografías sin tocar código.
+
+## Colecciones recomendadas en Shopify
+
+Crea colecciones para cada tramo de edad y asígnalas en **Comprar por edad**:
+
+- Recién nacido (RN)
+- Bebé (0–12 meses)
+- Niño pequeño (1–3 años)
+- Niño (4–8 años)
+- Accesorios (gorros, mantas, calcetines, etc.)
+
+En cada producto usa variantes de **Talla** para que se muestren en la ficha y en las tarjetas.

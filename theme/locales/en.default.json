@@ -42,12 +42,15 @@
     "sold_out": "Sold out",
     "unavailable": "Unavailable",
     "quantity": "Quantity",
-    "from_price": "From {{ price }}"
+    "from_price": "From {{ price }}",
+    "size_guide": "Size guide",
+    "materials": "Soft, comfortable materials"
   },
   "collections": {
     "title": "Collections",
     "empty": "No products",
-    "view_all": "View all"
+    "view_all": "View all",
+    "shop_collection": "View collection"
   },
   "newsletter": {
     "heading": "Join our list",
@@ -62,5 +65,8 @@
   "search": {
     "placeholder": "Search products...",
     "no_results": "No results"
+  },
+  "age_categories": {
+    "shop_by_age": "Shop by age"
   }
 }

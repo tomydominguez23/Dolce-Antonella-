@@ -1,26 +1,21 @@
 {
   "sections": {
-    "hero": {
-      "type": "hero-banner",
-      "settings": {}
+    "hero": { "type": "hero-banner", "settings": {} },
+    "ages": {
+      "type": "age-categories",
+      "settings": {},
+      "blocks": {
+        "rn": { "type": "category", "settings": { "title": "Recién nacido", "subtitle": "RN · Prematuro" } },
+        "baby": { "type": "category", "settings": { "title": "Bebé", "subtitle": "0 a 12 meses" } },
+        "toddler": { "type": "category", "settings": { "title": "Niño pequeño", "subtitle": "1 a 3 años" } },
+        "kid": { "type": "category", "settings": { "title": "Niño", "subtitle": "4 a 8 años" } },
+        "accessories": { "type": "category", "settings": { "title": "Accesorios", "subtitle": "Gorros, mantas y más" } }
+      },
+      "block_order": ["rn", "baby", "toddler", "kid", "accessories"]
     },
-    "featured": {
-      "type": "featured-collection",
-      "settings": {}
-    },
-    "story": {
-      "type": "image-with-text",
-      "settings": {}
-    },
-    "newsletter": {
-      "type": "newsletter",
-      "settings": {}
-    }
+    "featured": { "type": "featured-collection", "settings": {} },
+    "story": { "type": "image-with-text", "settings": {} },
+    "newsletter": { "type": "newsletter", "settings": {} }
   },
-  "order": [
-    "hero",
-    "featured",
-    "story",
-    "newsletter"
-  ]
+  "order": ["hero", "ages", "featured", "story", "newsletter"]
 }

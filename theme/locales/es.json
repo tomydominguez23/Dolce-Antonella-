@@ -42,12 +42,15 @@
     "sold_out": "Agotado",
     "unavailable": "No disponible",
     "quantity": "Cantidad",
-    "from_price": "Desde {{ price }}"
+    "from_price": "Desde {{ price }}",
+    "size_guide": "Guía de tallas",
+    "materials": "Materiales suaves y cómodos"
   },
   "collections": {
     "title": "Colecciones",
     "empty": "No hay productos",
-    "view_all": "Ver todo"
+    "view_all": "Ver todo",
+    "shop_collection": "Ver colección"
   },
   "newsletter": {
     "heading": "Unete a nuestra lista",
@@ -62,5 +65,8 @@
   "search": {
     "placeholder": "Buscar productos...",
     "no_results": "Sin resultados"
+  },
+  "age_categories": {
+    "shop_by_age": "Comprar por edad"
   }
 }

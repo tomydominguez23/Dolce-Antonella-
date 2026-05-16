@@ -1,0 +1,66 @@
+{
+  "general": {
+    "meta": {
+      "page": "Page {{ page }}"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "label": "Pagination"
+    },
+    "404": {
+      "title": "Page not found",
+      "subtext": "The page you requested does not exist or has been moved.",
+      "back_home": "Back to home"
+    }
+  },
+  "accessibility": {
+    "skip_to_content": "Skip to content",
+    "close": "Close",
+    "menu": "Menu"
+  },
+  "header": {
+    "menu": "Menu",
+    "cart": "Cart",
+    "search": "Search"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout",
+    "continue_shopping": "Continue shopping",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "view_full": "View full cart",
+    "line_product": "Product",
+    "line_total": "Line total",
+    "update": "Update cart"
+  },
+  "products": {
+    "add_to_cart": "Add to cart",
+    "sold_out": "Sold out",
+    "unavailable": "Unavailable",
+    "quantity": "Quantity",
+    "from_price": "From {{ price }}"
+  },
+  "collections": {
+    "title": "Collections",
+    "empty": "No products",
+    "view_all": "View all"
+  },
+  "newsletter": {
+    "heading": "Join our list",
+    "subtext": "Get news and offers.",
+    "email_placeholder": "Your email",
+    "submit": "Subscribe",
+    "success": "Thanks for subscribing!"
+  },
+  "footer": {
+    "copyright": "© {{ year }} {{ shop_name }}. All rights reserved."
+  },
+  "search": {
+    "placeholder": "Search products...",
+    "no_results": "No results"
+  }
+}

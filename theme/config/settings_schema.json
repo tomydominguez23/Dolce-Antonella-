@@ -1,0 +1,26 @@
+[
+  {"name":"theme_info","theme_name":"Dolce Antonella","theme_version":"1.0.0","theme_author":"Dolce Antonella","theme_documentation_url":"https://github.com","theme_support_url":"https://github.com"},
+  {"name":"Colores","settings":[
+    {"type":"color","id":"color_background","label":"Fondo","default":"#FBF7F2"},
+    {"type":"color","id":"color_foreground","label":"Texto principal","default":"#2C2418"},
+    {"type":"color","id":"color_primary","label":"Color primario","default":"#8B4A3A"},
+    {"type":"color","id":"color_accent","label":"Acento","default":"#C9A227"},
+    {"type":"color","id":"color_muted","label":"Texto secundario","default":"#6B5E52"},
+    {"type":"color","id":"color_border","label":"Bordes","default":"#E8DDD0"}
+  ]},
+  {"name":"Tipografia","settings":[
+    {"type":"font_picker","id":"type_header_font","label":"Fuente titulos","default":"playfair_display_n4"},
+    {"type":"font_picker","id":"type_body_font","label":"Fuente cuerpo","default":"lato_n4"}
+  ]},
+  {"name":"Diseno","settings":[
+    {"type":"range","id":"page_width","min":1000,"max":1600,"step":20,"unit":"px","label":"Ancho maximo","default":1280},
+    {"type":"range","id":"section_spacing","min":40,"max":120,"step":4,"unit":"px","label":"Espaciado secciones","default":72},
+    {"type":"range","id":"border_radius","min":0,"max":24,"step":2,"unit":"px","label":"Radio bordes","default":8},
+    {"type":"image_picker","id":"favicon","label":"Favicon"}
+  ]},
+  {"name":"Redes sociales","settings":[
+    {"type":"text","id":"social_instagram","label":"Instagram URL"},
+    {"type":"text","id":"social_facebook","label":"Facebook URL"},
+    {"type":"text","id":"social_whatsapp","label":"WhatsApp numero con codigo pais"}
+  ]}
+]

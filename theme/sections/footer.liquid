@@ -1,0 +1,95 @@
+<footer class="footer">
+  <div class="footer__inner page-width">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        {%- if section.settings.logo != blank -%}
+          {{ section.settings.logo | image_url: width: 200 | image_tag: class: 'footer__logo', alt: shop.name }}
+        {%- else -%}
+          <p class="footer__shop-name">{{ shop.name }}</p>
+        {%- endif -%}
+        {%- if section.settings.description != blank -%}
+          <p class="footer__description">{{ section.settings.description }}</p>
+        {%- endif -%}
+      </div>
+
+      {%- if section.settings.menu.links.size > 0 -%}
+        <div class="footer__column">
+          <h3 class="footer__heading">{{ section.settings.menu_title }}</h3>
+          <ul class="footer__links">
+            {%- for link in section.settings.menu.links -%}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+
+      <div class="footer__column">
+        <h3 class="footer__heading">{{ section.settings.contact_title }}</h3>
+        {%- if shop.email != blank -%}
+          <p><a href="mailto:{{ shop.email }}">{{ shop.email }}</a></p>
+        {%- endif -%}
+        <ul class="footer__social">
+          {%- if settings.social_instagram != blank -%}
+            <li><a href="{{ settings.social_instagram }}" target="_blank" rel="noopener">Instagram</a></li>
+          {%- endif -%}
+          {%- if settings.social_facebook != blank -%}
+            <li><a href="{{ settings.social_facebook }}" target="_blank" rel="noopener">Facebook</a></li>
+          {%- endif -%}
+          {%- if settings.social_whatsapp != blank -%}
+            <li>
+              <a href="https://wa.me/{{ settings.social_whatsapp }}" target="_blank" rel="noopener">WhatsApp</a>
+            </li>
+          {%- endif -%}
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copyright">
+        {{ 'footer.copyright' | t: year: 'now' | date: '%Y', shop_name: shop.name }}
+      </p>
+      <div class="footer__payment">
+        {%- for type in shop.enabled_payment_types -%}
+          {{ type | payment_type_svg_tag: class: 'footer__payment-icon' }}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Pie de página",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Descripción",
+      "default": "Dulces artesanales hechos con amor y los mejores ingredientes."
+    },
+    {
+      "type": "text",
+      "id": "menu_title",
+      "label": "Título del menú",
+      "default": "Enlaces"
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menú del pie",
+      "default": "footer"
+    },
+    {
+      "type": "text",
+      "id": "contact_title",
+      "label": "Título contacto",
+      "default": "Contacto"
+    }
+  ]
+}
+{% endschema %}

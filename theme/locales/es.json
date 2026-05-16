@@ -1,0 +1,66 @@
+{
+  "general": {
+    "meta": {
+      "page": "Pagina {{ page }}"
+    },
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "label": "Paginación"
+    },
+    "404": {
+      "title": "Página no encontrada",
+      "subtext": "La página que buscas no existe o ha sido movida.",
+      "back_home": "Volver al inicio"
+    }
+  },
+  "accessibility": {
+    "skip_to_content": "Ir al contenido",
+    "close": "Cerrar",
+    "menu": "Menu"
+  },
+  "header": {
+    "menu": "Menu",
+    "cart": "Carrito",
+    "search": "Buscar"
+  },
+  "cart": {
+    "title": "Tu carrito",
+    "empty": "Tu carrito esta vacio",
+    "subtotal": "Subtotal",
+    "checkout": "Finalizar compra",
+    "continue_shopping": "Seguir comprando",
+    "remove": "Eliminar",
+    "quantity": "Cantidad",
+    "view_full": "Ver carrito completo",
+    "line_product": "Producto",
+    "line_total": "Total línea",
+    "update": "Actualizar carrito"
+  },
+  "products": {
+    "add_to_cart": "Anadir al carrito",
+    "sold_out": "Agotado",
+    "unavailable": "No disponible",
+    "quantity": "Cantidad",
+    "from_price": "Desde {{ price }}"
+  },
+  "collections": {
+    "title": "Colecciones",
+    "empty": "No hay productos",
+    "view_all": "Ver todo"
+  },
+  "newsletter": {
+    "heading": "Unete a nuestra lista",
+    "subtext": "Recibe novedades y ofertas.",
+    "email_placeholder": "Tu correo",
+    "submit": "Suscribirme",
+    "success": "Gracias por suscribirte!"
+  },
+  "footer": {
+    "copyright": "© {{ year }} {{ shop_name }}. Todos los derechos reservados."
+  },
+  "search": {
+    "placeholder": "Buscar productos...",
+    "no_results": "Sin resultados"
+  }
+}

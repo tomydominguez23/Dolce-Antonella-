@@ -1,0 +1,85 @@
+<header class="header" data-header>
+  <div class="header__inner page-width">
+    <button
+      type="button"
+      class="header__menu-toggle"
+      aria-label="{{ 'accessibility.menu' | t }}"
+      aria-expanded="false"
+      data-menu-toggle
+    >
+      <span class="header__menu-icon"></span>
+    </button>
+
+    <div class="header__logo">
+      <a href="{{ routes.root_url }}" class="header__logo-link">
+        {%- if section.settings.logo != blank -%}
+          {{
+            section.settings.logo
+            | image_url: width: 280
+            | image_tag: class: 'header__logo-image', alt: shop.name, widths: '140, 200, 280'
+          }}
+        {%- else -%}
+          <span class="header__logo-text">{{ shop.name }}</span>
+        {%- endif -%}
+      </a>
+    </div>
+
+    <nav class="header__nav" data-nav aria-label="{{ 'header.menu' | t }}">
+      <ul class="header__nav-list">
+        {%- for link in section.settings.menu.links -%}
+          <li class="header__nav-item">
+            <a href="{{ link.url }}" class="header__nav-link{% if link.active %} is-active{% endif %}">
+              {{ link.title }}
+            </a>
+          </li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a href="{{ routes.search_url }}" class="header__action" aria-label="{{ 'header.search' | t }}">
+        {% render 'icon-search' %}
+      </a>
+      <button
+        type="button"
+        class="header__action header__cart-toggle"
+        aria-label="{{ 'header.cart' | t }}"
+        data-cart-toggle
+      >
+        {% render 'icon-cart' %}
+        <span class="header__cart-count" data-cart-count{% if cart.item_count == 0 %} hidden{% endif %}>
+          {{ cart.item_count }}
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div class="header__mobile-nav" data-mobile-nav hidden>
+    <ul class="header__mobile-list">
+      {%- for link in section.settings.menu.links -%}
+        <li>
+          <a href="{{ link.url }}" class="header__mobile-link">{{ link.title }}</a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Cabecera",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo"
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menú",
+      "default": "main-menu"
+    }
+  ]
+}
+{% endschema %}

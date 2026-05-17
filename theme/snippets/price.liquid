@@ -1,0 +1,19 @@
+{%- liquid
+  assign compare_at = product.compare_at_price
+  assign price = product.price
+  assign on_sale = false
+  if compare_at > price
+    assign on_sale = true
+  endif
+-%}
+
+<span class="price{% if on_sale %} price--on-sale{% endif %}">
+  {%- if product.price_varies -%}
+    <span class="price__from">{{ 'products.from_price' | t: price: product.price_min | money }}</span>
+  {%- else -%}
+    <span class="price__regular">{{ price | money }}</span>
+  {%- endif -%}
+  {%- if on_sale -%}
+    <s class="price__compare">{{ compare_at | money }}</s>
+  {%- endif -%}
+</span>

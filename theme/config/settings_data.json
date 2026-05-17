@@ -1,0 +1,15 @@
+{
+  "current": {
+    "color_background": "#FAF8F6",
+    "color_foreground": "#2D3142",
+    "color_primary": "#7B8FA3",
+    "color_accent": "#D4A5A5",
+    "color_muted": "#5C6370",
+    "color_border": "#E8E4E0",
+    "type_header_font": "playfair_display_n4",
+    "type_body_font": "lato_n4",
+    "page_width": 1280,
+    "section_spacing": 72,
+    "border_radius": 8
+  }
+}
